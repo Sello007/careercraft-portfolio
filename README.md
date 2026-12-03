@@ -36,6 +36,7 @@ This repository documents our complete project lifecycle, adhering strictly to A
 10. [Investment Ask & Fund Allocation](#10-investment-ask--fund-allocation)
 11. [Agile Logbook (July – October 2026 Chronological Record)](#11-agile-logbook-july--october-2026-chronological-record)
 12. [Evidence & Screenshots Gallery](#12-evidence--screenshots-gallery)
+13. [Agile Development Improvements and Recommendations](#13-agile-development-improvements-and-recommendations)
 
 ---
 
@@ -131,6 +132,51 @@ Furthermore, CareerCraft bridges the financial accessibility gap by offering a l
 | **PB-07** | Student Cohort Usability Pilots (30–50 students) | Medium | In Progress | 8 | Late-September 2026 | Lerato |
 | **PB-08** | Institutional Partner Admin Dashboard Integration | Low | To Do | 8 | Post-October 2026 | Livhuwani |
 
+
+# 5.1 Product Backlog Reflection
+
+## Situation
+
+During the development of CareerCraft South Africa, our team used a Master Product Backlog to organise, prioritise and monitor the features required to develop our AI-powered career platform. The backlog contained eight major items covering the responsive landing page, investor pitch, UI prototyping, brand identity, subscription functionality, AI-powered ATS integration, usability testing and institutional administration.
+
+## Evaluation of Backlog Management
+
+The backlog helped the team establish a structured development roadmap by identifying each feature's priority, current status, estimated story points, target milestone and responsible team member.
+
+High-priority features were addressed first because they were essential to establishing the foundation of CareerCraft. For example, the landing page and hosting setup, investor pitch and UI prototyping were prioritised to establish the product's identity and demonstrate its value.
+
+Medium-priority items, including brand identity and student usability pilots, supported the improvement and validation of the platform. Lower-priority institutional administration functionality was scheduled for a later development stage because it was not essential to the initial product release.
+
+The backlog also improved accountability because every item had an assigned owner. This made it easier to identify responsibility and monitor development progress.
+
+## Challenges and Limitations
+
+One challenge was estimating the effort required for features involving AI integration and external services. The AI Engine and ATS Scoring API Integration was allocated 13 story points, making it one of the largest development items.
+
+Another challenge was balancing immediate development requirements with long-term business objectives. Features such as the institutional partner dashboard were important for future expansion but had to remain lower priority while the core platform was being developed.
+
+The backlog also showed that some features remained incomplete. The AI Engine integration and student cohort usability pilots were still marked as In Progress, while the institutional administration dashboard remained To Do. This demonstrated that having a planned feature does not necessarily mean that it has been delivered.
+
+## Lessons Learned and Improvements
+
+Through this process, I learned that a product backlog must be treated as a continuously evolving planning document rather than a fixed list of requirements.
+
+In future iterations, I would improve backlog management by:
+
+1. Reviewing and updating priorities regularly based on stakeholder and lecturer feedback.
+2. Breaking large features into smaller, measurable development tasks.
+3. Improving story-point estimates by considering technical complexity, dependencies and available resources.
+4. Defining clear acceptance criteria for every major backlog item.
+5. Recording the reason for changes in priority or development status.
+6. Ensuring that completed backlog items have supporting testing or implementation evidence.
+
+## Conclusion
+
+Overall, the Master Product Backlog provided our team with a clear development direction and improved task ownership, prioritisation and visibility. However, the remaining In Progress and To Do items highlighted the importance of continuous refinement and realistic planning.
+
+I learned that successful Agile backlog management requires regular communication, realistic estimation and the ability to adapt priorities as project requirements change.
+
+
 ---
 
 ## 6. 🏃‍♂️ Active Sprint Backlog & Iteration Planning
@@ -145,6 +191,65 @@ Furthermore, CareerCraft bridges the financial accessibility gap by offering a l
 | **T-203** | Aggregate feedback from campus pilot testing | Lerato | Completed | 5 pts |
 | **T-204** | Audit Netlify deployment security and CORS headers | Sello | Completed | 1 pt |
 | **T-205** | Finalize database schema for CV template export module | Lwandile | To Do | 5 pts |
+
+# 6.1 Sprint Backlog Reflection
+
+## Situation and Sprint Objective
+
+During Sprint 6, our team focused on improving the stability, usability and technical readiness of CareerCraft South Africa. The sprint followed a two-week development cycle.
+
+Our main sprint goal was to finalise profile state persistence, complete ATS scoring verification and refine the platform's brand guidelines.
+
+The sprint backlog was used to divide this objective into smaller tasks, assign responsibilities and estimate the effort required for each activity.
+
+## Evaluation of Sprint Performance
+
+The Sprint 6 backlog contained five tasks with a combined estimated effort of 16 story points.
+
+The completed activities included:
+
+- **T-203:** Aggregating feedback from campus pilot testing (5 story points).
+- **T-204:** Auditing Netlify deployment security and CORS headers (1 story point).
+
+These completed tasks demonstrated progress in gathering user feedback and reviewing the security configuration of the deployed platform.
+
+However, three tasks remained incomplete:
+
+- **T-201:** Refining profile form input state handling and error alerts (3 story points) remained In Progress.
+- **T-202:** Conducting cross-browser session persistence tests (2 story points) remained To Do.
+- **T-205:** Finalising the database schema for the CV template export module (5 story points) remained To Do.
+
+This meant that the sprint backlog contained both completed and outstanding work. Therefore, the sprint should not be considered fully completed based only on the tasks that were successfully delivered.
+
+## Challenges Encountered
+
+One of the main challenges was managing tasks with different levels of technical complexity. Profile state persistence, database schema development and cross-browser testing required careful implementation and verification.
+
+Another challenge was ensuring that individual tasks contributed directly to the overall sprint goal. For example, the profile persistence task and cross-browser testing task were closely related and depended on the successful implementation of the profile functionality.
+
+The remaining tasks also demonstrated the importance of considering dependencies when assigning work and estimating sprint capacity.
+
+## Lessons Learned and Improvements
+
+The Sprint 6 experience demonstrated that effective sprint planning requires more than assigning tasks and setting deadlines. The team must continuously monitor progress, communicate blockers and ensure that tasks remain aligned with the sprint goal.
+
+For future sprints, I would recommend:
+
+1. Breaking complex technical tasks into smaller and more manageable activities.
+2. Reviewing task progress regularly during team meetings.
+3. Identifying dependencies before assigning tasks.
+4. Allowing sufficient time for testing and fixing defects.
+5. Prioritising unfinished tasks during the next sprint planning session.
+6. Using clear completion criteria so that a task is only marked Completed after implementation and verification.
+
+## Conclusion
+
+Overall, Sprint 6 helped the team make progress in user feedback collection and deployment security auditing. However, the outstanding profile persistence, cross-browser testing and database schema tasks demonstrated that not all planned work had been completed.
+
+I learned that Agile development is an iterative process in which incomplete tasks must be evaluated, reprioritised and carried forward where necessary.
+
+In future sprints, I would place greater emphasis on realistic workload estimation, continuous progress monitoring and early identification of technical blockers.
+
 
 ---
 
@@ -217,6 +322,87 @@ Successfully transitioned CareerCraft from static Figma designs to a fully funct
 
 Integrated core frontend navigation, responsive CTA hero sections ("Build My Career Profile", "Compare Plans"), dynamic branding tokens, and verified live cross-device accessibility. Configured Netlify continuous deployment pipelines linked directly to the primary GitHub repository branch to support real-time iterative updates.
 
+
+# 11.1 Agile Logbook Reflection
+
+## Introduction
+
+The Agile Logbook provided a chronological record of our team's activities, decisions, challenges and progress throughout the development of CareerCraft South Africa. It helped document how the project evolved from initial planning and business development into prototyping, backlog management and web application deployment.
+
+## Reflection on Project Progress
+
+### Phase 1: Pitch Deck and Deliverable Push
+
+During Phase 1, Pitch Deck and Deliverable Push, I participated in sprint planning, reviewed the investor presentation structure and helped coordinate responsibilities.
+
+One challenge was the lack of experience with professional slide design. Seeking guidance from a senior IT student helped address this limitation.
+
+The instability of my home network also demonstrated the importance of having alternative working environments, such as the university's IT laboratories.
+
+### Phase 2: Backlog Refinement and Trello Setup
+
+During Phase 2, Backlog Refinement and Trello Setup, the team reviewed the existing backlog and made adjustments based on lecturer feedback.
+
+This helped me understand that Agile planning is not a once-off activity. Requirements, priorities and task ownership must be reviewed as the project develops.
+
+### Phase 3: Prototyping and Accessible Redesign
+
+During Phase 3, Prototyping and Accessible Redesign, the initial dark-themed Figma prototype received feedback that its contrast was insufficient and difficult to read.
+
+The team responded by redesigning the interface using a brighter and more accessible colour scheme.
+
+This experience taught me the importance of accepting constructive criticism and using stakeholder feedback to improve product quality.
+
+### Phase 4: Functional Web App Deployment and Netlify Integration
+
+During Phase 4, Functional Web App Deployment and Netlify Integration, the project progressed from static design concepts to a deployed web application.
+
+Integrating frontend navigation, responsive sections and continuous deployment improved my understanding of how design, development and hosting work together within a software project.
+
+## Challenges and How They Were Addressed
+
+Several challenges influenced the project:
+
+- **Network instability:** Alternative access to campus IT facilities helped maintain project activities.
+- **Limited design experience:** Guidance from a senior student helped improve the investor presentation.
+- **Research limitations:** Access restrictions and paywalls made market research more difficult and required additional verification.
+- **Design accessibility:** Lecturer feedback identified readability problems, leading to a revised interface.
+- **Technical integration:** Moving from static designs to a deployed application required attention to hosting, navigation and deployment configuration.
+
+These experiences demonstrated that project challenges should be identified early, communicated to the team and addressed through practical solutions.
+
+## Personal Learning and Development
+
+The project improved my understanding of Agile principles, particularly iterative development, collaboration, task ownership, continuous feedback and adaptability.
+
+I also developed a better appreciation for the importance of maintaining accurate project documentation. The logbook made it easier to reflect on previous decisions, understand the reasons behind changes and identify areas that required further attention.
+
+One of my most important lessons was that receiving negative feedback does not necessarily indicate failure. The feedback received on the initial Figma prototype helped the team improve the accessibility and presentation of CareerCraft.
+
+I also learned that technical development depends on effective communication and coordination. Even when individual members are responsible for separate tasks, their work must contribute towards a shared project objective.
+
+## Areas for Improvement
+
+If I were to manage a similar project again, I would:
+
+1. Maintain more frequent and detailed progress updates.
+2. Record meeting dates, decisions, responsibilities and blockers consistently.
+3. Capture screenshots of important development milestones as they happen.
+4. Identify technical dependencies earlier to reduce delays.
+5. Conduct regular reviews of completed and outstanding tasks.
+6. Request stakeholder feedback earlier in the design and development process.
+7. Maintain a clearer connection between sprint objectives, backlog items and completed deliverables.
+
+## Conclusion
+
+Overall, maintaining the Agile Logbook helped me understand the practical value of Scrum and iterative project management.
+
+It provided a record of our development journey while highlighting the importance of teamwork, accountability, adaptability and continuous improvement.
+
+The experience strengthened my ability to work within a collaborative development environment and taught me that successful project delivery depends not only on the final product but also on the planning, communication, decisions and learning that take place throughout the development lifecycle.
+
+
+
 ---
 
 ## 12. 📸 Evidence & Screenshots Gallery
@@ -253,6 +439,30 @@ Integrated core frontend navigation, responsive CTA hero sections ("Build My Car
 **Figure 12.7:** Agile Team Charter & Member Roles  
 ![Agile Team Charter](assets/screenshots/team-charter.png.png)  
 *Outlines the team's mission, vision, sprint framework, and member responsibilities for Livhuwani, Lwandile, Sello, and Lerato.*
+
+---
+
+# 13. Agile Development Improvements and Recommendations
+
+Based on the team's development experience, the following improvements are recommended for future iterations:
+
+1. **Continuous backlog refinement:** Review and update priorities based on stakeholder feedback and changing project requirements.
+2. **Improved sprint planning:** Break larger technical tasks into smaller activities with realistic estimates.
+3. **Better task monitoring:** Use Trello consistently to record task ownership, progress and blockers.
+4. **Stronger testing procedures:** Verify completed features through functional, usability and compatibility testing.
+5. **Consistent documentation:** Maintain dated records of meetings, decisions, development activities and challenges.
+6. **Improved communication:** Encourage regular team updates to identify issues before they affect sprint objectives.
+7. **Evidence-based completion:** Ensure that completed tasks are supported by screenshots, test results or other verifiable project evidence.
+
+## Final Reflection
+
+The development of CareerCraft South Africa demonstrated the importance of Agile project management in organising work, managing changing requirements and improving collaboration.
+
+Through the use of the Product Backlog, Sprint Backlog and Agile Logbook, the team was able to structure development activities, monitor progress and document important decisions.
+
+Although challenges were encountered during planning, prototyping and deployment, these experiences provided valuable opportunities for learning and improvement.
+
+The project reinforced the importance of continuous feedback, realistic planning, accountability and iterative development in delivering a successful software product.
 
 ---
 *© 2026 CareerCraft South Africa & Catalyst Youth Innovation Team.*
